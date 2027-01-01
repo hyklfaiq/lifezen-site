@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- New release? Update the version, size, three .apk links and SHA-256 on this page. -->
+  <!-- New release? Publish it on GitHub first, then update the version, size, four .apk links, release link and SHA-256 on this page. -->
   <!-- Changed styles.css or script.js? Raise its ?v= number so browsers fetch the new file. -->
   <title>LifeZen | Student Life, Simplified</title>
   <meta name="description" content="LifeZen is an Android app for students: tasks, exams, timetable, habits, sleep and money in one place. No account, and your data stays on your phone.">
@@ -12,6 +12,12 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="LifeZen | Student Life, Simplified">
   <meta property="og:description" content="Tasks, exams, timetable, habits, sleep and money in one student app.">
+  <meta property="og:url" content="https://hyklfaiq.github.io/lifezen-site/">
+  <meta property="og:image" content="https://hyklfaiq.github.io/lifezen-site/assets/images/link-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="LifeZen: your semester, in one app. Free on Android.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="./assets/images/lotus.svg" type="image/svg+xml">
   <link rel="preload" href="./assets/fonts/Fredoka.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./styles.css?v=2">
@@ -27,7 +33,7 @@
         <a href="#home" class="brand"><img src="./assets/images/lotus.svg" alt="" width="40" height="40">LifeZen</a>
         <div class="links">
           <a href="#tour">Tour</a><a href="#integration">i-Ma'luum</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
-          <a class="btn small" href="https://github.com/hyklfaiq/LifeZen/releases/download/v3.0.0/LifeZen-3.0.0.apk">Download</a>
+          <a class="btn small" href="https://github.com/hyklfaiq/LifeZen/releases/download/v3.1.0/LifeZen-3.1.0.apk">Download</a>
         </div>
       </nav>
       <div class="hero-grid">
@@ -35,11 +41,11 @@
           <h1>Classes, sleep and money, sorted before lunch.</h1>
           <p class="lead">LifeZen keeps your timetable, tasks, exams, habits, sleep and spending in one app made for students.</p>
           <div class="cta">
-            <a class="btn" href="https://github.com/hyklfaiq/LifeZen/releases/download/v3.0.0/LifeZen-3.0.0.apk">Download for Android</a>
+            <a class="btn" href="https://github.com/hyklfaiq/LifeZen/releases/download/v3.1.0/LifeZen-3.1.0.apk">Download for Android</a>
             <a class="btn line" href="#tour">Take the tour</a>
           </div>
           <p class="downloads"><b id="downloads">32</b> downloads so far</p>
-          <p class="meta">Version 3.0.0, 60 MB. Needs Android 7.0 or newer. <a href="#safe">Is it safe?</a></p>
+          <p class="meta">Version 3.1.0, 60 MB. Needs Android 7.0 or newer. <a href="#safe">Is it safe?</a></p>
         </div>
         <div class="hero-phones">
           <div class="phone back"><img src="./assets/images/schedule-dark.png" width="720" height="1600" alt="LifeZen timetable in dark mode"></div>
@@ -74,8 +80,8 @@
             <div class="say">
               <p class="name">Planner</p>
               <h3>Tasks with steps, not just titles</h3>
-              <p>Break an assignment into steps, flag what matters and let the weekly things repeat themselves. Exams live here too.</p>
-              <ul><li>Due date, planned time, both or neither</li><li>Repeat daily, on weekdays, weekly or monthly</li><li>Swipe to delete, with undo</li></ul>
+              <p>Break an assignment into steps, flag what matters and let the weekly things repeat themselves. Exams live here too, with the venue and seat number.</p>
+              <ul><li>Due date, planned time, both or neither</li><li>Repeat daily, on weekdays, weekly or monthly</li><li>Import final exams from i-Ma'luum</li><li>Swipe to delete, with undo</li></ul>
             </div>
             <div class="phone"><img src="./assets/images/planner.png" data-light="./assets/images/planner.png" data-dark="./assets/images/planner-dark.png" width="720" height="1600" loading="lazy" alt="Planner screen: January calendar with today's tasks underneath"></div>
           </article>
@@ -113,14 +119,15 @@
     <section class="import wrap" id="integration">
       <div class="crop"><div><img src="./assets/images/schedule.png" width="720" height="1600" loading="lazy" alt="Timetable with each subject in its own colour"></div></div>
       <div>
-        <h2>Stop retyping your timetable.</h2>
-        <p class="sub">If you study at IIUM, bring your classes in from i-Ma'luum at the start of the semester.</p>
+        <h2>Stop retyping your classes and exams.</h2>
+        <p class="sub">If you study at IIUM, bring your classes in from i-Ma'luum at the start of the semester, and your final exams when the schedule is out.</p>
         <ol class="flow">
           <li><b>Sign in on i-Ma'luum's own page.</b> It opens inside LifeZen. The app does not read or store your password.</li>
           <li><b>Import your classes.</b> Course codes, venues, sections and lecturers come along.</li>
-          <li><b>Change anything you like.</b> Imported classes can be edited like the ones you add yourself.</li>
+          <li><b>Import your final exams.</b> You get the date, exact time, venue and seat number. If the schedule changes, import again to update them.</li>
+          <li><b>Change anything you like.</b> Imported classes and exams can be edited like the ones you add yourself.</li>
         </ol>
-        <p class="aside">Not at IIUM? Add classes by hand. Everything else works the same.</p>
+        <p class="aside">Not at IIUM? Add classes and exams by hand. Everything else works the same.</p>
       </div>
     </section>
 
@@ -129,7 +136,7 @@
       <div class="mosaic">
         <div class="tile sun wide">
           <div class="count" aria-hidden="true"><b data-from="24" data-to="9">9</b>days</div>
-          <div><h3>Exams count down</h3><p>Add the date and venue once. Home shows the days left, and a reminder arrives before the exam.</p></div>
+          <div><h3>Exams count down</h3><p>Import your finals from i-Ma'luum or add exams yourself. Home shows the days left, and a reminder arrives before the exam.</p></div>
         </div>
         <div class="tile mint">
           <p class="fig" aria-hidden="true">RM <span data-from="0" data-to="22.41" data-dp="2">22.41</span></p>
@@ -159,7 +166,7 @@
     <section class="get wrap" id="install">
       <h2>Install it in three steps.</h2>
       <ol class="steps">
-        <li><h3>Download the app</h3><p>Tap <a href="https://github.com/hyklfaiq/LifeZen/releases/download/v3.0.0/LifeZen-3.0.0.apk">Download</a> on your Android phone, then open the file when it finishes.</p></li>
+        <li><h3>Download the app</h3><p>Tap <a href="https://github.com/hyklfaiq/LifeZen/releases/download/v3.1.0/LifeZen-3.1.0.apk">Download</a> on your Android phone, then open the file when it finishes.</p></li>
         <li><h3>Allow the install</h3><p>Android may ask you to allow installs from your browser or file manager.</p></li>
         <li><h3>Add your timetable</h3><p>Import it from i-Ma'luum or add your classes by hand.</p></li>
       </ol>
@@ -174,12 +181,12 @@
         <dl>
           <div><dt>What it can use</dt><dd>Notifications, exact reminder times, vibration, starting reminders after a restart, and the internet for the i-Ma'luum page.</dd></div>
           <div><dt>What it never asks for</dt><dd>Your location, contacts, messages, microphone or camera.</dd></div>
-          <div><dt>Where the file comes from</dt><dd>Straight from the <a href="https://github.com/hyklfaiq/LifeZen/releases/tag/v3.0.0" target="_blank" rel="noopener noreferrer">LifeZen release on GitHub</a>, next to its source code.</dd></div>
+          <div><dt>Where the file comes from</dt><dd>Straight from the <a href="https://github.com/hyklfaiq/LifeZen/releases/tag/v3.1.0" target="_blank" rel="noopener noreferrer">LifeZen release on GitHub</a>, next to its source code.</dd></div>
         </dl>
         <details>
           <summary>Check the file yourself</summary>
-          <p>The SHA-256 of LifeZen-3.0.0.apk is below. If your copy gives the same code, it is the file we published. You can also upload it to <a href="https://www.virustotal.com/gui/home/upload" target="_blank" rel="noopener noreferrer">VirusTotal</a> to scan it with many antivirus engines.</p>
-          <code>3c2da6dc3d9b4178626248743cbe5e2afe2b8f4977011fcf3f43b1fa34753f62</code>
+          <p>The SHA-256 of LifeZen-3.1.0.apk is below. If your copy gives the same code, it is the file we published. You can also upload it to <a href="https://www.virustotal.com/gui/home/upload" target="_blank" rel="noopener noreferrer">VirusTotal</a> to scan it with many antivirus engines.</p>
+          <code>04d15d5d94c8f7ad35c0d08dbd1de4efdc6964dfdf531beddfec575d9da38e13</code>
         </details>
       </div>
     </section>
@@ -188,8 +195,10 @@
       <h2>Quick answers.</h2>
       <div>
         <details><summary>Is there an iOS version?</summary><p>Not at the moment. LifeZen is released as an Android APK for Android 7.0 and newer.</p></details>
-        <details><summary>Do I need an account?</summary><p>No. The only sign-in is on i-Ma'luum's own page, and only if you import your timetable from there.</p></details>
+        <details><summary>Do I need an account?</summary><p>No. The only sign-in is on i-Ma'luum's own page, and only if you import your timetable or exams from there.</p></details>
         <details><summary>Is the i-Ma'luum import official?</summary><p>No. LifeZen is an independent student project, not an IIUM service.</p></details>
+        <details><summary>How do I import my final exams?</summary><p>Open Planner, tap the three dots, then "Import exams from i-Ma'luum". Exams you added by hand are not matched with imported ones, so check for duplicates.</p></details>
+        <details><summary>Why does an exam only say AM or PM?</summary><p>LifeZen could not open your exam slip, which has the exact times. Tap the exam to set the time yourself, or import again later.</p></details>
         <details><summary>Can I get my timetable out again?</summary><p>Yes. Export it as an ICS file for calendar apps, a CSV for spreadsheets, or a PNG to share.</p></details>
         <details><summary>What is it built with?</summary><p>Flutter and Dart. The <a href="https://github.com/hyklfaiq/LifeZen" target="_blank" rel="noopener noreferrer">source is on GitHub</a>.</p></details>
       </div>
@@ -200,7 +209,7 @@
     <svg class="art" viewBox="-190 -190 380 200" aria-hidden="true"><path d="M0 0Q-58-92 0-190Q58-92 0 0Z" transform="rotate(-68)" style="--r:-68deg"/><path d="M0 0Q-58-92 0-190Q58-92 0 0Z" transform="rotate(-34)" style="--r:-34deg"/><path d="M0 0Q-58-92 0-190Q58-92 0 0Z" transform="rotate(0)" style="--r:0deg"/><path d="M0 0Q-58-92 0-190Q58-92 0 0Z" transform="rotate(34)" style="--r:34deg"/><path d="M0 0Q-58-92 0-190Q58-92 0 0Z" transform="rotate(68)" style="--r:68deg"/></svg>
     <div class="wrap">
       <h2>Start with tomorrow's classes.</h2>
-      <a class="btn" href="https://github.com/hyklfaiq/LifeZen/releases/download/v3.0.0/LifeZen-3.0.0.apk">Download for Android</a>
+      <a class="btn" href="https://github.com/hyklfaiq/LifeZen/releases/download/v3.1.0/LifeZen-3.1.0.apk">Download for Android</a>
       <div class="foot">
         <ul>
           <li><a href="https://github.com/hyklfaiq/LifeZen" target="_blank" rel="noopener noreferrer">GitHub</a></li>
