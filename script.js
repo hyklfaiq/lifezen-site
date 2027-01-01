@@ -76,8 +76,38 @@
     });
   }, { threshold: 0.25 });
 
+  // On phones the hero screenshots start below the first screen, so they wait
+  // until about half of them can be seen. Wider screens animate on load.
+  const phones = document.querySelector('.hero-phones');
+  if (matchMedia('(max-width: 960px)').matches) {
+    phones.classList.add('watch');
+    new IntersectionObserver(([entry], self) => {
+      if (!entry.isIntersecting) return;
+      self.disconnect();
+      phones.classList.add('in');
+    }, { threshold: 0.45 }).observe(phones);
+  }
+
   document.querySelectorAll('.stage, .crop, .flow li, .tile, .steps li, footer').forEach((el) => {
     el.classList.add('watch');
     seen.observe(el);
   });
+})();
+
+// Real download total from GitHub, added up over every release.
+// The badge stays hidden if GitHub cannot be reached.
+(async () => {
+  try {
+    const res = await fetch('https://api.github.com/repos/hyklfaiq/LifeZen/releases?per_page=100');
+    if (!res.ok) return;
+    const total = (await res.json())
+      .flatMap((release) => release.assets)
+      .filter((file) => file.name.endsWith('.apk'))
+      .reduce((sum, file) => sum + file.download_count, 0);
+    if (total > 0) {
+      const number = document.createElement('b');
+      number.textContent = total.toLocaleString('en');
+      document.getElementById('downloads').append(number, total === 1 ? ' download so far' : ' downloads so far');
+    }
+  } catch { /* offline or blocked */ }
 })();
