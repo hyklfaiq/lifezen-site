@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- New release? Update the version, size, three .apk links and SHA-256 on this page. -->
+  <!-- Changed styles.css or script.js? Raise its ?v= number so browsers fetch the new file. -->
   <title>LifeZen | Student Life, Simplified</title>
   <meta name="description" content="LifeZen is an Android app for students: tasks, exams, timetable, habits, sleep and money in one place. No account, and your data stays on your phone.">
   <meta name="theme-color" content="#86C5FF">
@@ -13,7 +14,7 @@
   <meta property="og:description" content="Tasks, exams, timetable, habits, sleep and money in one student app.">
   <link rel="icon" href="./assets/images/lotus.svg" type="image/svg+xml">
   <link rel="preload" href="./assets/fonts/Fredoka.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=2">
 </head>
 
 <body>
@@ -37,7 +38,7 @@
             <a class="btn" href="https://github.com/hyklfaiq/LifeZen/releases/download/v3.0.0/LifeZen-3.0.0.apk">Download for Android</a>
             <a class="btn line" href="#tour">Take the tour</a>
           </div>
-          <p class="downloads" id="downloads"></p>
+          <p class="downloads"><b id="downloads">32</b> downloads so far</p>
           <p class="meta">Version 3.0.0, 60 MB. Needs Android 7.0 or newer. <a href="#safe">Is it safe?</a></p>
         </div>
         <div class="hero-phones">
@@ -213,7 +214,7 @@
     </div>
   </footer>
 
-  <script src="./script.js"></script>
+  <script src="./script.js?v=2"></script>
 </body>
 
 </html>

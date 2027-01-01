@@ -61,7 +61,6 @@ section { scroll-margin-top: 24px; }
 .meta { margin-top: 16px; font-size: 16px; font-weight: 600; }
 .downloads { display: inline-flex; align-items: center; gap: 9px; min-height: 50px; margin-top: 22px; padding: 0 22px; border-radius: 99px; background: var(--sun); color: var(--sun-ink); font-weight: 700; }
 .downloads b { font: 600 28px/1 var(--display); }
-.downloads:empty { visibility: hidden; } /* keeps its space so nothing jumps when the number loads */
 .hero-phones { position: relative; height: 620px; align-self: end; }
 .hero-phones .phone { position: absolute; width: 310px; }
 .hero-phones .front { left: 0; top: 24px; z-index: 1; }
@@ -226,8 +225,7 @@ footer .btn:hover { background: #14572a; }
   .hero-copy .lead { animation-delay: .1s; }
   .hero-copy .cta { animation-delay: .2s; }
   .hero-copy .meta { animation-delay: .3s; }
-  .hero-copy .downloads { animation: none; }
-  .hero-copy .downloads:not(:empty) { animation: pop .6s .3s var(--spring) backwards; }
+  .hero-copy .downloads { animation: pop .6s .3s var(--spring) backwards; }
   footer.watch .art path { transform: rotate(0) scale(.6); transition: transform 1.4s var(--out); }
   footer.in .art path { transform: rotate(var(--r)); }
 

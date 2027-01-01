@@ -95,7 +95,7 @@
 })();
 
 // Real download total from GitHub, added up over every release.
-// The badge stays hidden if GitHub cannot be reached.
+// The number written in index.html stays if GitHub cannot be reached.
 (async () => {
   try {
     const res = await fetch('https://api.github.com/repos/hyklfaiq/LifeZen/releases?per_page=100');
@@ -105,9 +105,7 @@
       .filter((file) => file.name.endsWith('.apk'))
       .reduce((sum, file) => sum + file.download_count, 0);
     if (total > 0) {
-      const number = document.createElement('b');
-      number.textContent = total.toLocaleString('en');
-      document.getElementById('downloads').append(number, total === 1 ? ' download so far' : ' downloads so far');
+      document.getElementById('downloads').textContent = total.toLocaleString('en');
     }
   } catch { /* offline or blocked */ }
 })();
